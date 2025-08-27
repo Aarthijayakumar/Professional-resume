@@ -1,0 +1,148 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #F5F7FA;
+  color: #1b2836;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background: #21498a;
+  color: #fff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #ffcb62;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  margin: 3px 0;
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: #21498a;
+  }
+  .nav-menu.active {
+    display: flex;
+  }
+  .hamburger {
+    display: flex;
+  }
+}
+
+.header,
+section {
+  padding: 2rem;
+  background: #fff;
+  margin: 1rem 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(33, 73, 138, 0.08);
+}
+
+.hero-name {
+  color: #21498a;
+  font-size: 2.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #21498a;
+  margin-bottom: 1rem;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 1rem;
+}
+
+.section h2 {
+  margin-bottom: 1rem;
+  color: #21498a;
+  font-size: 1.35rem;
+}
+
+ul {
+  line-height: 1.9;
+  padding-left: 2rem;
+}
+
+.education-list,
+.skill-group,
+.project-item,
+.internship-item {
+  margin-bottom: 1rem;
+}
+
+.skill-group {
+  margin-top: 0.5rem;
+  background: #f5f7fa;
+  padding: 0.75rem 1rem;
+  border-radius: 7px;
+  display: inline-block;
+  box-shadow: 0 1px 8px rgba(33, 73, 138, 0.07);
+}
+
+@media (max-width: 600px) {
+  .container,
+  .header,
+  section {
+    padding: 1rem;
+  }
+  .hero-name {
+    font-size: 2rem;
+  }
+}
